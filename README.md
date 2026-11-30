@@ -18,11 +18,13 @@ co-leadership of [OncoHarmony Network](https://github.com/OncoHarmony-Network) w
 
 ## Featured Projects
 
+🧭 **[oxo-flow](https://github.com/Traitome/oxo-flow)** — AI-native, verified scientific workflow engine  
+🌲 **[sigminer](https://github.com/ShixiangWang/sigminer)** — Toolkit for genomic alteration (mutational) signature analysis and visualization in R  
+📊 **[Bizard](https://github.com/openbiox/Bizard)** — Biomedical visualization atlas (R, Python, Julia)  
+🧫 **[SigBridgeR](https://github.com/WangLabCSU/SigBridgeR)** — Integrative toolkit for single-cell screening of phenotype-associated cells  
 🌟 **[UCSCXenaShiny](https://github.com/openbiox/UCSCXenaShiny)** — Interactive Shiny app for exploring UCSC Xena datasets  
 🔧 **[UCSCXenaTools](https://github.com/ropensci/UCSCXenaTools)** — R toolkit to access and manipulate UCSC Xena data  
-⚗️ **[bregr](https://github.com/WangLabCSU/bregr)** — Selected research software from WangLab @ CSU  
-📰 **[weekly](https://github.com/openbiox/weekly)** — Openbiox Weekly: curated bioinformatics news and resources  
-🎓 **[Tech-Workshop](https://github.com/OncoHarmony-Network/Tech-Workshop)** — OncoHarmony Network workshops and teaching materials
+⚗️ **[bregr](https://github.com/WangLabCSU/bregr)** — Selected research software from WangLab @ CSU
 
 ## Connect with Me
 
